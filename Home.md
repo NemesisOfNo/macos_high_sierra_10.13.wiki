@@ -1,1 +1,1 @@
-Welcome to the macos_high_sierra_10.13 wiki!
+[Upgrading users to macOS 10.13 using JAMF Pro](https://github.com/NemesisOfNo/macos_high_sierra_10.13/wiki/macOS-High-Sierra-Installer-Process-w-JAMF-Pro)
