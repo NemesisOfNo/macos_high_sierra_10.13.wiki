@@ -1,5 +1,5 @@
-## Initial setup
-### Create a pkg installer that drops the High Sierra app into /Users/Shared. Then we’ll create a postflight script that kicks off the automated installer using the **startosinstall** command. But to make things easier, we’re going to cache this pkg first, and then have users initiate the install from Self Service.
+# Initial setup
+Create a pkg installer that drops the High Sierra app into /Users/Shared. Then we’ll create a postflight script that kicks off the automated installer using the **startosinstall** command. But to make things easier, we’re going to cache this pkg first, and then have users initiate the install from Self Service.
 1. Put a copy of **Install macOS High Sierra.app** in **/Users/Shared** folder.
 2. Open **Composer**. Drag and drop the **Install macOS High Sierra.app** from the **/Users/Shared** folder into Composer.
 3. Ensure that the user and group permissions for the installer are inherited from the parent folder (**Shared**).
