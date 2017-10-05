@@ -1,4 +1,5 @@
 # Packaging macOS High Sierra
+This article was created using JAMF Pro 9.101.0 on Ubuntu 16.04 LTS.
 ## Initial setup
 Create a pkg installer that drops the High Sierra app into /Users/Shared. Then we’ll create a postflight script that kicks off the automated installer using the **startosinstall** command. But to make things easier, we’re going to cache this pkg first, and then have users initiate the install from Self Service.
 1. Put a copy of **Install macOS High Sierra.app** in **/Users/Shared** folder.
